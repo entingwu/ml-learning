@@ -1,0 +1,29 @@
+{
+  "pipeline_timestamp": "2025-12-04 18:16:55",
+  "pipeline_version": "1.0.0",
+  "config": {
+    "data_paths": {
+      "train": "train.csv",
+      "test": "test.csv"
+    },
+    "output_dirs": {
+      "plots": "plots",
+      "models": "models",
+      "results": "results"
+    }
+  },
+  "results": {
+    "inference": {
+      "predictions_count": 5000,
+      "models_used": [
+        "KNN",
+        "Random_Forest_Baseline",
+        "SVM",
+        "Random_Forest_Optimized",
+        "Logistic_Regression",
+        "Ensemble",
+        "Gradient_Boosting"
+      ]
+    }
+  }
+}
